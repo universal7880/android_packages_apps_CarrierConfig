@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <carrier_config>
+    <boolean name="carrier_volte_available_bool" value="true"/>
     <string-array name="mmi_two_digit_number_pattern_string_array" num="5">
         <item value="92"/>
         <item value="93"/>
